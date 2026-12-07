@@ -2,7 +2,7 @@ name: 最小定时测试
 
 on:
   schedule:
-    - cron: '*/5 * * * *'   # 每5分钟一次,最快的合法频率
+    - cron: '0,10,20,30,40,50 * * * *'   # 每5分钟一次,最快的合法频率
   workflow_dispatch:         # 手动兜底
 
 jobs:
