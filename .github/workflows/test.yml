@@ -1,0 +1,12 @@
+name: 最小定时测试
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'   # 每5分钟一次,最快的合法频率
+  workflow_dispatch:         # 手动兜底
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "schedule fired at $(date -u)"
